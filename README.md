@@ -203,12 +203,14 @@ Proyek ini dibuat untuk keperluan pembelajaran.
 ```powershell
 cd frontend
 npm run build
+npm run dev
 ```
 
 ### **Build Backend:**
 ```powershell
 cd backend/MancingStrike.API
 dotnet build --configuration Release
+dotnet run
 ```
 ---
 
